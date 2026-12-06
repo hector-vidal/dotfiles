@@ -23,11 +23,12 @@ Sobre la base de LazyVim, solo esto:
 | `lua/config/options.lua` | `spell = true`, `spelllang = { "es" }` | Corrector ortográfico en español |
 | `lua/config/options.lua` | Portapapeles con `clip.exe` y `powershell.exe` | Copiar y pegar con Windows desde WSL |
 | `lua/config/autocmds.lua` | `wrap` y `spell` en `text`, `markdown`, `gitcommit`, `typst` y `plaintex` | Ajuste de línea y corrector en archivos de texto |
+| `lua/config/keymaps.lua` | `<leader>uo` rota `spelllang` del búfer entre `es`, `en` y `es,en`, y activa el corrector | Cambiar el idioma del corrector sin escribir `:setlocal spelllang=...` (`<leader>us` lo activa o desactiva) |
 | `lua/config/lazy.lua` | `{ import = "extras.langs" }` antes de `{ import = "plugins" }` | Carga los extras de LazyVim y después los plugins propios |
 | `lua/extras/langs.lua` | Extras `lang.python`, `lang.docker`, `lang.markdown` y el servidor `bashls` | Soporte de Python, Docker, Markdown y Bash |
 | `lua/plugins/markdown.lua` | render-markdown.nvim con `preset = "obsidian"`, casillas visibles y LaTeX desactivado; markdownlint-cli2 con `--config ~/.markdownlint-cli2.yaml` | Markdown renderizado dentro del búfer, con aspecto de Obsidian, y linter sin falsos avisos |
 
-`keymaps.lua` y `lua/plugins/example.lua` son los de la plantilla de LazyVim; `example.lua` empieza con
+`lua/plugins/example.lua` es el de la plantilla de LazyVim: empieza con
 `if true then return {} end` y no carga nada.
 
 La primera vez que se abre un archivo con el corrector activo, Neovim pregunta si descarga el diccionario español
