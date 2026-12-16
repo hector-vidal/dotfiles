@@ -346,6 +346,17 @@ hide-if-single = true
 #   # Send escape sequence to clear screen
 #   { key = "l", with = "control", esc = "\u001b[2J\u001b[H" }
 # ]
+#
+# Atajos para dividir la terminal, los mismos que en WezTerm e iTerm2. Se usan
+# letras con Ctrl+Shift porque funcionan igual en cualquier SO y distribución de
+# teclado. Los nativos de Rio (Cmd+D y Cmd+Shift+D en macOS) siguen activos
+[bindings]
+keys = [
+  # Divide la terminal lado a lado (panel nuevo a la derecha)
+  { key = "e", with = "control | shift", action = "SplitRight" },
+  # Divide la terminal arriba/abajo (panel nuevo debajo). Es la letra O, no el cero
+  { key = "o", with = "control | shift", action = "SplitDown" },
+]
 
 # Platform
 #
@@ -367,6 +378,8 @@ audio = true
 placeholder = "▲"
 content = "{{ PROGRAM }} - {{ ABSOLUTE_PATH }}"
 
+# Las URLs se abren con Ctrl+clic o con Ctrl+Shift+U (U de URL); Ctrl+Shift+O,
+# el valor de la plantilla, queda para dividir la terminal
 [hints]
 rules = [
     {
@@ -376,7 +389,7 @@ rules = [
         persist = false,
         action = { command = "open" },
         mouse = { enabled = true, mods = ["Ctrl"] }, 
-        binding = { key = "O", mods = ["Control", "Shift"] }
+        binding = { key = "U", mods = ["Control", "Shift"] }
     }
 ]
 

@@ -1,7 +1,7 @@
 # Rio
 
 [Rio](https://rioterm.com/) es un emulador de terminal acelerado por GPU, escrito en Rust. En este repositorio es la
-alternativa a [WezTerm](wezterm.md), con el mismo tema y la misma fuente.
+alternativa a [WezTerm](wezterm.md), con el mismo tema, la misma fuente y los mismos atajos de división.
 
 ## Instalación
 
@@ -24,9 +24,26 @@ Elemento de akmon: `rio`.
 | `[renderer]` | `performance = "high"`, 120 fps | |
 | `[bell]` | Visual y sonora | |
 | `confirm-before-quit` | `true` | Pide confirmación al cerrar |
-| `[hints]` | URLs detectadas en pantalla | Se abren con `Ctrl` + clic o con `Ctrl+Shift+O` |
+| `[hints]` | URLs detectadas en pantalla | Se abren con `Ctrl` + clic o con `Ctrl+Shift+U` |
+| `[bindings]` | Atajos de división | Los mismos que en WezTerm e iTerm2 |
 
 No hay bloque `[shell]` en la raíz: Rio usa el shell de inicio de sesión del usuario.
+
+## Atajos
+
+| Atajo | Acción |
+|---|---|
+| `Ctrl+Shift+E` | Divide el panel lado a lado (el nuevo, a la derecha) |
+| `Ctrl+Shift+O` | Divide el panel arriba/abajo (el nuevo, debajo). Es la letra O, no el cero |
+| `Ctrl+Shift+U` | Abre la URL señalada por los hints (U de URL) |
+
+Los de división son los mismos que en [WezTerm](wezterm.md) e [iTerm2](iterm2.md) y usan letras para funcionar igual con
+cualquier distribución de teclado. Los atajos nativos de Rio siguen disponibles: en macOS, `Cmd+D` (lado a lado) y
+`Cmd+Shift+D` (arriba/abajo).
+
+Abrir URLs estaba en `Ctrl+Shift+O`, el valor de la plantilla de Rio, y pasó a `Ctrl+Shift+U` para dejar la O a la
+división. En Linux con IBus, `Ctrl+Shift+U` es la entrada de caracteres Unicode y puede capturar el atajo antes que Rio;
+`Ctrl` + clic sigue funcionando.
 
 ## Diferencias por sistema operativo
 

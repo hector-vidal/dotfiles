@@ -46,7 +46,7 @@ mano.
 | [ripgrep](https://github.com/BurntSushi/ripgrep) | Opciones por defecto de `rg`: mayúsculas inteligentes y ocultos sin `.git` | `.ripgreprc` | [ripgrep.md](docs/ripgrep.md) |
 | [Starship](https://starship.rs/) | Prompt con usuario, host, directorio y rama de Git | `.config/starship.toml` | [starship.md](docs/starship.md) |
 | [WezTerm](https://wezterm.org/) | Terminal con transparencia, pestañas abajo y atajos para dividir paneles | `.wezterm.lua` | [wezterm.md](docs/wezterm.md) |
-| [Rio](https://rioterm.com/) | Terminal alternativa con el mismo aspecto | `.config/rio/` | [rio.md](docs/rio.md) |
+| [Rio](https://rioterm.com/) | Terminal alternativa con el mismo aspecto y los atajos de división de WezTerm | `.config/rio/` | [rio.md](docs/rio.md) |
 | [iTerm2](https://iterm2.com/) | Terminal de macOS con el mismo aspecto, los atajos de división de WezTerm y el directorio heredado en ventanas, pestañas y paneles | `Library/Application Support/iTerm2/DynamicProfiles/dotfiles.json` (en `darwin/`) | [iterm2.md](docs/iterm2.md) |
 | [bat](https://github.com/sharkdp/bat) | `cat` con resaltado, con el tema Dracula corregido para que los números de línea se lean | `.config/bat/` | [bat.md](docs/bat.md) |
 | [Git](https://git-scm.com/) | Alias `gll` y `gls` para ver el historial como grafo | `.gitconfig` | [git.md](docs/git.md) |

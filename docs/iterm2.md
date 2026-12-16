@@ -32,6 +32,7 @@ siguen abriéndose con el perfil anterior.
 | `Normal Font` | `JetBrainsMonoNFM-Regular 13` | JetBrainsMono Nerd Font Mono a 13, la fuente común a todas las herramientas |
 | `Custom Directory` | `Recycle` | Ventanas, pestañas y paneles nuevos abren en el directorio de la sesión activa |
 | `Scrollback in Alternate Screen` | `false` | Las aplicaciones de pantalla completa (LazyGit, Neovim, gitcosmo) no dejan copias de su pantalla en el historial al redimensionar la ventana o al redibujarse. Es "Save lines to scrollback in alternate screen mode" en Settings > Profiles > Terminal |
+| `Show Rich Tab Content` | `false` | Pestañas de una sola línea con el título. Con iTerm2 3.7 las pestañas enriquecidas añaden debajo la ruta y el proceso, y triplican su altura |
 | `Ansi 0 Color` … `Selection Color` | Dracula | Colores de [dracula/iterm](https://github.com/dracula/iterm), copiados tal cual |
 
 Lo que no está en el JSON lo hereda el perfil de los valores por defecto de iTerm2.
@@ -43,7 +44,7 @@ Lo que no está en el JSON lo hereda el perfil de los valores por defecto de iTe
 | `Ctrl+Shift+E` | Divide el panel lado a lado (el nuevo, a la derecha) |
 | `Ctrl+Shift+O` | Divide el panel arriba/abajo (el nuevo, debajo). Es la letra O, no el cero |
 
-Son los mismos que en WezTerm y se definen por tecla física, así que funcionan igual con cualquier distribución de
+Son los mismos que en WezTerm y [Rio](rio.md), y se definen por tecla física, así que funcionan igual con cualquier distribución de
 teclado. Los atajos nativos de iTerm2 siguen disponibles: `Cmd+D` (lado a lado) y `Cmd+Shift+D` (arriba/abajo).
 
 iTerm2 llama "vertical" a la división con una línea vertical (paneles lado a lado); WezTerm lo llama `SplitHorizontal`.

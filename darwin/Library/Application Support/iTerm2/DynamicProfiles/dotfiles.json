@@ -6,6 +6,7 @@
       "Normal Font": "JetBrainsMonoNFM-Regular 13",
       "Custom Directory": "Recycle",
       "Scrollback in Alternate Screen": false,
+      "Show Rich Tab Content": false,
       "Keyboard Map": {
         "0x45-0x60000-0xe": {
           "Action": 29,
